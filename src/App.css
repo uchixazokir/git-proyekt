@@ -1,0 +1,139 @@
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 100px;
+  
+  
+}
+header img{
+  width: 100px;
+
+}
+
+header div{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+header a{
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+header button{
+  background-color: #4CAF4F;
+  border: none;
+  color: white;
+  height: 60px;
+  height: 40px;
+}
+
+.box{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 120px;
+  background-color: white;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+.box img{
+  width: 430px;
+  height: 335px;
+}
+.box button{
+  width: 93px;
+  height: 48px;
+  color: white;
+  background-color: #4CAF4F;
+  border: none;
+}
+.box div h1{
+  font-size: 90px;
+}
+.box div p{
+  color: #717171;
+}
+.head{
+  text-align: center;
+}
+.logos{
+  display: flex;
+  justify-content: space-around;
+  
+}
+.logos img{
+   width: 50px;
+}
+.head2{
+  text-align: center;
+  color: #4D4D4D;
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  margin-left: 550px;
+  margin-top: 40px;
+  
+}
+.box2 div{
+    width: 309px;
+    height: 308px;
+    
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    box-shadow: 0px 0.67px 1.34px 0px #ABBED133;
+
+}
+.box2 div img{
+  width: 90px;
+}
+.box2{
+  display: flex;
+  gap: 50px;
+  justify-content: space-around;
+  margin-top: 25px;
+}
+.box3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  background: #fff;
+  padding: 60px 80px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.box3 img {
+  width: 300px;
+  height: auto;
+}
+
+.box3 h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.box3 p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.box3 button {
+  background-color: #36b37e;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.box3 button:hover {
+  background-color: #2e9b6b;
+}
